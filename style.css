@@ -3,8 +3,16 @@
     object-fit: cover;
 }
 .card{
+    width: 250px;
     transition: transform 0.2s;
+    margin: 10px auto
 }
 .card:hover{
     transform: scale(1.05);
 }
+.loader{
+    display: flex;
+    justify-content: center;
+}
+
+
